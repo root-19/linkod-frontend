@@ -1,0 +1,31 @@
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Android/IntelliJ
+build/
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+.cxx/
+
+# Metro
+.metro-health-check*
+
+# Bundle artifacts
+*.jsbundle
+
+# Ruby / CocoaPods (iOS, if added later)
+**/Pods/
+
+# Misc
+*.log
+
+# Release signing key (never commit)
+upload-keystore.jks

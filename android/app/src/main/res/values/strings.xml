@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppListeners</string>
+    <string name="notification_listener_label">AppListeners Notification Capture</string>
+    <string name="capture_channel_name">Captured notifications</string>
+    <string name="capture_channel_description">Alerts you when AppListeners captures a notification from another app.</string>
+    <string name="capture_fallback_text">Notification captured</string>
+</resources>
